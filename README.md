@@ -40,7 +40,6 @@
 | API Base | `https://www.lbapi.xyz/v1` |
 | Telegram 频道 | [@lao8api](https://t.me/lao8api) |
 | 下游 / 工作室 | [@laoba54](https://t.me/laoba54) |
-| QQ 群 | 629196369 |
 
 邮箱注册、每日签到；控制台支持 Cherry Studio / LobeChat / AI as Workspace 一键导入。
 
