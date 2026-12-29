@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LB中转站 · AI 破甲中转站 + FY 破甲助手</title>
+<meta name="description" content="LB中转站：主推 DeepSeek V4.1 Flash 无审查 0.20x；19 个模型、11 个分组；一个 OpenAI 兼容 /v1 接口接通 GPT / Claude / GLM / DeepSeek；配套 FY 本地客户端破甲助手。">
+<meta name="keywords" content="LB中转站, LB API, AI破甲中转站, DeepSeek V4.1 Flash 无审查, GPT破甲, Claude Opus, OpenAI兼容, FY破甲助手">
+<meta name="author" content="LB中转站">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://1936654525.github.io/lbapi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LB中转站 · AI 破甲中转站 + FY 破甲助手">
+<meta property="og:description" content="主推 DeepSeek V4.1 Flash 无审查 0.20x；19 个模型、11 个分组；配套 FY 本地客户端破甲助手。">
+<meta property="og:url" content="https://1936654525.github.io/lbapi/">
+<meta property="og:image" content="https://1936654525.github.io/lbapi/assets/lbapi-poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23f97316'/%3E%3Ctext x='50' y='68' font-size='46' text-anchor='middle' fill='white' font-family='sans-serif'%3ELB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"LB中转站 · AI 破甲中转站 + FY 破甲助手","description":"主推 DeepSeek V4.1 Flash 无审查 0.20x；19 个模型、11 个分组；配套 FY 本地客户端破甲助手。","inLanguage":"zh-CN","mainEntityOfPage":"https://1936654525.github.io/lbapi/","author":{"@type":"Organization","name":"LB中转站"},"publisher":{"@type":"Organization","name":"LB中转站","url":"https://www.lbapi.xyz"},"datePublished":"2026-12-30","dateModified":"2026-12-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB中转站","item":"https://www.lbapi.xyz"},{"@type":"ListItem","position":2,"name":"主页","item":"https://1936654525.github.io/lbapi/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"LB中转站是什么","acceptedAnswer":{"@type":"Answer","text":"一个 OpenAI 兼容 /v1 的 AI 中转站，提供破甲、无审查、高缓存等分组；当前 19 个模型、11 个分组，支持邮箱注册、每日签到。"}},{"@type":"Question","name":"DeepSeek V4.1 Flash 无审查多少钱","acceptedAnswer":{"@type":"Answer","text":"deepseek-v4.1-flash-1214-cyber 和 1017-cyber 双版本同价，标准档输入 0.80 / 输出 2.74 / 缓存 0.143 元每 1M tokens；下游/工作室对接价 0.67 / 2.5 / 0.14，联系 @laoba54。"}},{"@type":"Question","name":"FY 破甲助手是必须的吗","acceptedAnswer":{"@type":"Answer","text":"不是。LB 的 /v1 接口可以直接接 OpenAI 兼容客户端；FY Core Offline 是给本地 Codex、Claude 等客户端做破甲注入的可选工具，两者可以单用也可以搭配。"}}]}]}
+</script>
+</head>
+<body>
+<header>
+  <div class="in">
+    <a class="brand" href="https://1936654525.github.io/lbapi/">LB<span>中转站</span></a>
+    <nav>
+      <a href="https://1936654525.github.io/lbapi-ad/">简介</a>
+      <a href="https://1936654525.github.io/lbapi-rates/">价格</a>
+      <a href="https://1936654525.github.io/lbapi-guide/">指南</a>
+      <a href="https://1936654525.github.io/lbapi-cherry-studio/">Cherry Studio</a>
+      <a href="https://1936654525.github.io/lbapi-fy/">FY 助手</a>
+      <a href="https://www.lbapi.xyz" rel="noopener">官网</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">LB API · BREAK THE ARMOR</div>
+      <h1>LB中转站<br><span>AI 破甲中转站</span></h1>
+      <p>主推 <strong>DeepSeek V4.1 Flash 无审查 0.20x</strong>；一个 OpenAI 兼容的 <code>/v1</code> 接口，接通 GPT、Claude、GLM、DeepSeek。</p>
+      <p>再配 <strong>FY Core Offline</strong>，给本地的 Codex / Claude 客户端做破甲接入。中转负责供血，FY 负责破甲。</p>
+      <div class="stats">
+        <span class="stat"><b>19</b> 个模型</span>
+        <span class="stat"><b>11</b> 个分组</span>
+        <span class="stat"><b>0.20x</b> 起</span>
+        <span class="stat"><b>OpenAI</b> /v1</span>
+      </div>
+      <a class="cta" href="https://www.lbapi.xyz" target="_blank" rel="noopener">打开 LB中转站</a>
+      <a class="cta ghost" href="https://1936654525.github.io/lbapi-rates/">看价格表</a>
+    </div>
+    <img src="assets/lbapi-poster.png" width="1080" height="1600" alt="LB中转站海报：DeepSeek V4.1 Flash 无审查 0.20x">
+  </section>
+
+  <h2>LB 是什么</h2>
+  <p>LB中转站是一个面向开发者、工作室和重度 AI 用户的 <strong>API 破甲中转站</strong>：上游接多家模型，下游暴露 OpenAI 兼容的 <code>/v1</code> 接口。注册后拿到 API Key，把 base_url 和 model 填进客户端即可使用。</p>
+  <p>目前站内有 <strong>19 个模型、11 个分组</strong>，支持邮箱注册、每日签到，价格公开、按量计费。主推 DeepSeek 无审组，同时也提供 GPT 强破甲、GPT 蓝队、Claude 高缓存、GLM 无甲无审查、官 DeepSeek 等多条线路。</p>
+
+  <h2>一｜主推：DeepSeek V4.1 Flash 无审查 0.20x</h2>
+  <p><code>deepseek-v4.1-flash-1214-cyber</code> 和 <code>deepseek-v4.1-flash-1017-cyber</code> 双版本同价，归在无审组 <strong>0.20x</strong>。</p>
+  <table>
+    <thead><tr><th>模型</th><th>分组</th><th>输入</th><th>输出</th><th>缓存</th></tr></thead>
+    <tbody>
+      <tr><td><code>deepseek-v4.1-flash-1214-cyber</code></td><td>DeepSeek 无审 0.20x</td><td>¥0.80</td><td>¥2.74</td><td>¥0.143</td></tr>
+      <tr><td><code>deepseek-v4.1-flash-1017-cyber</code></td><td>DeepSeek 无审 0.20x</td><td>¥0.80</td><td>¥2.74</td><td>¥0.143</td></tr>
+      <tr><td><code>gpt-6.1-terra</code></td><td>强破甲 0.28x</td><td>¥0.28</td><td>¥1.40</td><td>¥0.014</td></tr>
+      <tr><td><code>gpt-6.2-sol</code></td><td>强破甲 0.28x</td><td>¥0.56</td><td>¥2.80</td><td>¥0.028</td></tr>
+      <tr><td><code>claude-opus-5-6</code></td><td>kiro 0.15x</td><td>¥1.20</td><td>¥2.80</td><td>¥0.090</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:13px;color:#5b6b7c">单位：元 / 1M tokens（输入 / 输出 / 缓存读取，标准档）。缓存价需要命中缓存；实际扣费以所选分组和实际 Token 为准。</p>
+  <div class="note">
+    <strong>下游 / 工作室对接：</strong><code>deepseek-v4.1-flash-1214-cyber</code> 输入 ¥0.67 / 输出 ¥2.5 / 缓存 ¥0.14（元 / 1M tokens），联系 <a href="https://t.me/laoba54" target="_blank" rel="noopener">@laoba54</a>。
+  </div>
+
+  <h2>二｜不止 DeepSeek：11 个分组，多条线路</h2>
+  <ul>
+    <li><strong>DeepSeek 无审 0.20x</strong>：DeepSeek V4.1 Flash 1214-cyber / 1017-cyber。</li>
+    <li><strong>GPT 强破甲 0.28x</strong>：gpt-6.1-terra、gpt-6.2-sol、gpt-6.2-astra、gpt-6.3-astra、gpt-6-astra、gpt-5.6-sol 等。</li>
+    <li><strong>GPT 蓝队 0.6x</strong>：大白话路线，无云审无 cyber。</li>
+    <li><strong>Claude 高缓存 0.15x</strong>：claude-opus-5-6 / claude-opus-5-5（kiro 线路）。</li>
+    <li><strong>GLM 无甲无审查 0.5x</strong>，<strong>官 DeepSeek 0.35x</strong>，以及 GPT 反蒸馏 0.25x / 0.3x 等。</li>
+  </ul>
+  <p>完整分组、模型与价格见 <a href="https://1936654525.github.io/lbapi-rates/">LB中转站价格表与倍率总表</a>。</p>
+
+  <h2>三｜FY 破甲助手</h2>
+  <p><strong>FY Core Offline</strong> 是配套的本地客户端破甲助手：一键把 FY 的技能 / 人格层注入 Codex、Claude 等本地客户端，验证词 <code>FY</code>，支持检查接入完整性、重启客户端和完全撤销。</p>
+  <ul>
+    <li>支持 Codex / Claude，另覆盖 DeepSeek、Hermes、ZCode、WorkBuddy。</li>
+    <li>一键接入；可「检查接入完整性」、打开接入文件夹、完全撤销。</li>
+    <li>需要显式调用技能时，在需求开头加上「使用技能」。</li>
+    <li>当前版本 v1.0.61，下载见 <a href="https://github.com/1936654525/fy-core-offline/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>。</li>
+  </ul>
+  <p>产品页：<a href="https://1936654525.github.io/lbapi-fy/">FY Core Offline｜本地 AI 客户端破甲助手</a></p>
+
+  <h2>四｜两条路线不互斥</h2>
+  <p><strong>中转负责供血，FY 负责破甲。</strong></p>
+  <ul>
+    <li>想省事：直接把 LB 的 <code>/v1</code> 接口接进 Cherry Studio、LobeChat、AI as Workspace 等客户端。</li>
+    <li>想省钱 / 用自己的 Key 或订阅：下载 FY，把本地客户端注一遍；不用等中转。</li>
+    <li>想都要：LB 的 Key + FY 的本地注入一起用，模型和无审通道由 LB 提供，客户端侧由 FY 处理。</li>
+  </ul>
+  <p>LB 控制台支持 <strong>Cherry Studio、LobeChat、AI as Workspace</strong> 一键导入；也可以手动填 <code>https://www.lbapi.xyz/v1</code>。Cherry Studio 步骤见 <a href="https://1936654525.github.io/lbapi-cherry-studio/">配置指南</a>。</p>
+
+  <h2>五｜官网与联系</h2>
+  <table>
+    <tbody>
+      <tr><th>官网 / 注册</th><td><a href="https://www.lbapi.xyz" target="_blank" rel="noopener">https://www.lbapi.xyz</a></td></tr>
+      <tr><th>API Base</th><td><code>https://www.lbapi.xyz/v1</code></td></tr>
+      <tr><th>Telegram 频道</th><td><a href="https://t.me/lao8api" target="_blank" rel="noopener">@lao8api</a></td></tr>
+      <tr><th>下游 / 工作室对接</th><td><a href="https://t.me/laoba54" target="_blank" rel="noopener">@laoba54</a></td></tr>
+      <tr><th>QQ 群</th><td>629196369</td></tr>
+    </tbody>
+  </table>
+  <p>支持邮箱注册、每日签到；价格单位默认是 <strong>元 / 1M tokens</strong>（输入 / 输出 / 缓存读取，标准档）。实际以站内分组、实际 Token 用量和对接说明为准。</p>
+
+  <h2>先看哪一页</h2>
+  <ul>
+    <li>不知道 LB 是什么 → <a href="https://1936654525.github.io/lbapi-ad/">LB中转站是什么（一段话说清）</a></li>
+    <li>要看价格 / 分组倍率 → <a href="https://1936654525.github.io/lbapi-rates/">价格与倍率总表</a></li>
+    <li>不知道「破甲」是什么 → <a href="https://1936654525.github.io/lbapi-guide/">AI 破甲指南</a></li>
+    <li>要接 Cherry Studio → <a href="https://1936654525.github.io/lbapi-cherry-studio/">Cherry Studio 配置</a></li>
+    <li>要给本地 Codex / Claude 客户端做破甲 → <a href="https://1936654525.github.io/lbapi-fy/">FY 破甲助手</a></li>
+    <li>直接注册体验 → <a href="https://www.lbapi.xyz" target="_blank" rel="noopener">打开 LB中转站</a></li>
+  </ul>
+
+  <h2>常见问题</h2>
+  <h3>LB中转站是什么？</h3>
+  <p>一个 OpenAI 兼容的 <code>/v1</code> API 中转站，提供破甲、无审查、高缓存等分组；当前 19 个模型、11 个分组，支持邮箱注册、每日签到，按量计费。</p>
+  <h3>DeepSeek V4.1 Flash 无审查多少钱？</h3>
+  <p>1214-cyber / 1017-cyber 双版本同价：标准档输入 ¥0.80 / 输出 ¥2.74 / 缓存 ¥0.143（元 / 1M tokens）。下游 / 工作室对接价：<code>1214-cyber</code> 输入 ¥0.67 / 输出 ¥2.5 / 缓存 ¥0.14，联系 <a href="https://t.me/laoba54" target="_blank" rel="noopener">@laoba54</a>。</p>
+  <h3>FY 是必须的吗？</h3>
+  <p>不是。LB 的 <code>/v1</code> 接口可以直接接 OpenAI 兼容客户端；FY 是给本地 Codex、Claude 等客户端做破甲注入的可选工具，两者可以单用，也可以搭配。</p>
+
+  <p><a class="cta" href="https://www.lbapi.xyz" target="_blank" rel="noopener">打开 LB中转站 · 注册即开通</a></p>
+
+  <div class="tags">#LB中转站 #AI破甲中转站 #DeepSeek无审查 #GPT破甲 #ClaudeOpus #OpenAI兼容 #FY破甲助手</div>
+</main>
+<footer>
+  <p>LB中转站 · <a href="https://www.lbapi.xyz" target="_blank" rel="noopener">www.lbapi.xyz</a> · API Base <code>https://www.lbapi.xyz/v1</code></p>
+  <p>Telegram 频道 <a href="https://t.me/lao8api" target="_blank" rel="noopener">@lao8api</a> · 下游 / 工作室 <a href="https://t.me/laoba54" target="_blank" rel="noopener">@laoba54</a> · QQ 群 629196369</p>
+  <p>本页为 LB 的产品介绍；价格与账号以站内实际为准。更新于 2026-12-30。</p>
+</footer>
+</body>
+</html>
